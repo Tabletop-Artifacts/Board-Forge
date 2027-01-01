@@ -1,0 +1,37 @@
+{
+  "id": "board-forge",
+  "title": "Board Forge",
+  "description": "Procedural diegetic contract, bounty, and quest boards paired with a persistent theme-matched quest tracker.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Tabletop Artifacts"
+    }
+  ],
+  "url": "https://github.com/Tabletop-Artifacts/Board-Forge",
+  "manifest": "https://github.com/Tabletop-Artifacts/Board-Forge/releases/latest/download/module.json",
+  "download": "https://github.com/Tabletop-Artifacts/Board-Forge/releases/download/v1.0.0/board-forge.zip",
+  "esmodules": [
+    "dist/board-forge.mjs"
+  ],
+  "styles": [
+    "dist/styles.css"
+  ],
+  "socket": false,
+  "relationships": {
+    "requires": [
+      {
+        "id": "tabletop-artifacts-lib",
+        "type": "module",
+        "manifest": "https://github.com/Tabletop-Artifacts/Tabletop-Artifacts-Library/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ]
+  }
+}
